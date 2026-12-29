@@ -1,0 +1,38 @@
+# --- Data: never versioned (about 42 GB; regenerated with the scripts) ---
+Data/
+*.nc
+*.nc.part
+*.grib
+*.zip
+failures.log
+
+# --- Generated figures and tables (they live in figures/ at the project root) ---
+figures/
+*.png
+*.pdf
+*.csv
+*.bak
+
+# --- Python environment and caches ---
+.virtenv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Notebook backups (the working notebook is versioned, without outputs) ---
+*backup*.ipynb
+
+# --- Credentials (CDS API key lives in ~/.cdsapirc, outside the repo; just in case) ---
+.cdsapirc
+.env
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,7 @@
+# Notebooks are committed WITHOUT outputs (figures/prints): the local file keeps them,
+# git only stores the cleaned version. The filter is tools/strip_notebook_outputs.py and
+# must be activated once per clone (see README, "Instalación").
+*.ipynb filter=stripoutput
+
+# Normalize line endings in the repo (LF), keep the local Windows checkout as it is.
+* text=auto
